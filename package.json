@@ -31,7 +31,8 @@
     "audit": "node packages/cli/index.mjs audit --out examples/audit",
     "pack:check": "npm pack --dry-run",
     "proof": "node scripts/proof.mjs",
-    "generate:skills": "node scripts/generate-skills.mjs"
+    "generate:skills": "node scripts/generate-skills.mjs",
+    "docs": "node documents/build.mjs"
   },
   "homepage": "https://github.com/shahvatsalofficial/deploysutra-ai#readme",
   "repository": {
