@@ -25,7 +25,7 @@ test('canonical JSON ignores key order', () => assert.equal(canonical({b: 1, a: 
 test('seal/verify round trip', () => assert(verify(seal({a: 1}))));
 test('verify rejects non-object and unsealed', () => { assert(!verify(null)); assert(!verify({a: 1})); assert(!verify('x')); });
 test('verify survives JSON round trip with reordered keys', () => { const r = seal({z: 1, a: [1, {y: 2, b: 3}]}); const flip = v => (Array.isArray(v) ? v.map(flip) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).reverse().map(k => [k, flip(v[k])])) : v); const rev = flip(JSON.parse(JSON.stringify(r))); assert(verify(rev)); });
-test('version constant is 0.2.0', () => assert.equal(VERSION, '0.2.0'));
+test('version constant is 0.2.1', () => assert.equal(VERSION, '0.2.1'));
 
 // ---- YAML parser ----
 test('parser reads Deployment kind/name', () => { assert.equal(before().value.kind, 'Deployment'); assert.equal(before().value.metadata.name, 'checkout'); });

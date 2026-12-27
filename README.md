@@ -20,7 +20,7 @@ npx deploysutra-ai analyze --before old.yaml --after new.yaml --profile producti
 ```
 
 ## Why you can trust (or check) it
-| Claim | How it is verified | Recorded result (v0.2.0) |
+| Claim | How it is verified | Recorded result (v0.2.1) |
 |---|---|---|
 | Never deploys; no apply/deploy/destroy/rollback command | CLI tests + audit scan of `help` | pass |
 | No network, no subprocess in analysis code, no `eval` | audit scans `packages/` | pass |
@@ -30,7 +30,9 @@ npx deploysutra-ai analyze --before old.yaml --after new.yaml --profile producti
 | Same input, same digest | determinism + tamper tests | pass |
 | Rules do what they say | 50-case labelled corpus | exact *(author-labelled, not independent)* |
 
-**312 tests: 308 passed, 0 failed, 4 skipped** (symlink tests on a machine whose OS user cannot create symlinks; CI runs them) · **independent self-audit: 42 passed, 0 failed, 7 explicitly not run** · recorded on Windows 11, Node 24.
+Recorded proof run for v0.2.1 on Windows Node 24: 316 tests, 312 pass, 4 skipped, 0 fail (`docs/proof/environment.json`). Independent self-audit stays honest about checks that are not run. OpenSSF Gold is not claimed.
+
+Pull requests request review from `vatsalshah-ai` and `vatsalshah12` (`.github/CODEOWNERS`).
 
 Run the audit yourself and get **MD + HTML + JSON** evidence on your own machine:
 ```bash

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "product": "DeploySutra AI",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "scope": "IMPORTED_TOFU_PLAN_ACTIONS_ONLY",
   "formatVersion": "1.2",
   "changeCount": 2,
@@ -55,7 +55,7 @@
   ],
   "integrity": {
     "algorithm": "SHA-256",
-    "digest": "bed1b2aeef85b7b3c209777277ea0926ddfedd16b3ee2c96a56f3ad2895d8478",
+    "digest": "ae00feb9d8574029c9adb701c7e96cb6fa1f4634c3eb7c5e178544fede3e7ae3",
     "meaning": "Unkeyed integrity checksum, NOT a signature or proof of authenticity"
   }
 }

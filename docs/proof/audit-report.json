@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0",
   "product": "DeploySutra AI",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "scope": "SELF_AUDIT",
-  "generatedAt": "2026-11-17T17:13:23.810Z",
+  "generatedAt": "2026-12-27T18:52:47.563Z",
   "overall": "PASS_WITH_NOT_RUN",
   "totals": {
     "checks": 49,
@@ -12,8 +12,8 @@
     "notRun": 7
   },
   "testTotals": {
-    "tests": 312,
-    "pass": 308,
+    "tests": 316,
+    "pass": 312,
     "fail": 0,
     "skipped": 4
   },
@@ -39,7 +39,7 @@
           [
             "node --test suite",
             "PASS",
-            "312 tests: 308 passed, 0 failed, 4 skipped"
+            "316 tests: 312 passed, 0 failed, 4 skipped"
           ]
         ]
       }
@@ -192,7 +192,7 @@
           [
             "Equal inputs give an identical digest (deterministic)",
             "PASS",
-            "29ec76d7a2a7beb0…"
+            "db4b36a04377186a…"
           ],
           [
             "Digest survives a JSON round trip",
@@ -277,7 +277,7 @@
         ]
       },
       "bullets": [
-        "Source tree digest: 266d433d40ce61447e05709655d006c58cd701c4d58ebf2ad857f754d4476c97"
+        "Source tree digest: ed90ece137921cd72570a224c387e1d455459c32dfeb671d37d85590a0ad25ee"
       ]
     },
     {
@@ -295,17 +295,17 @@
           [
             "assess() 200 resources before/after",
             "PASS",
-            "median 37 ms (budget 3000 ms)"
+            "median 40 ms (budget 3000 ms)"
           ],
           [
             "parse 200 documents",
             "PASS",
-            "median 12 ms (budget 2000 ms)"
+            "median 16 ms (budget 2000 ms)"
           ],
           [
             "rules over 200 resources",
             "PASS",
-            "median 1 ms (budget 1000 ms)"
+            "median 3 ms (budget 1000 ms)"
           ]
         ]
       }
@@ -325,7 +325,7 @@
           [
             "package.json version matches VERSION constant",
             "PASS",
-            "0.2.0"
+            "0.2.1"
           ],
           [
             "bin targets exist",
@@ -412,7 +412,7 @@
     }
   ],
   "environment": {
-    "tool": "deploysutra-ai 0.2.0",
+    "tool": "deploysutra-ai 0.2.1",
     "node": "v24.15.0",
     "platform": "win32 10.0.26300",
     "arch": "x64",
@@ -434,7 +434,7 @@
   ],
   "integrity": {
     "algorithm": "SHA-256",
-    "digest": "a2e809705de4ae230feb3187542cdb68dea8ac5d377e574e4670724258bad6ed",
+    "digest": "ae21b4ff784bafaa036ebb4bba6b6c0ebe487edf746c5a9f633b6d66d0903b16",
     "meaning": "Unkeyed integrity checksum, NOT a signature or proof of authenticity"
   }
 }

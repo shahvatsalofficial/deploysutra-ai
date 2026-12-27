@@ -10,3 +10,5 @@
 - [ ] Maintainer-approved issue templates, Code of Conduct and vulnerability disclosure set.
 - [ ] Public landing page and demo contain truthful capabilities and high-quality accessible UI.
 - [ ] Versioned schemas, migration policy and signed release packages added when implemented.
+
+Track work in JIRA project `OSC` only. Comment the `OSC` issue after merge or release. Transition to Done only when acceptance is true. Do not use ClickUp.

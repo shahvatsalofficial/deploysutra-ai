@@ -1,7 +1,7 @@
 $ deploysutra doctor
 {
   "product": "DeploySutra AI",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "node": "v24.15.0",
   "nodeSupported": true,
   "platform": "win32",

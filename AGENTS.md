@@ -21,3 +21,9 @@ Run tests; inspect failing fixtures; implement a minimal tested increment; add f
 
 ## Roles
 20 named specialist agents and five portable capability skills are instruction files, not separate subscribed AI models. Use each role through the authorized host assistant; test native activation separately per IDE.
+
+
+## Work tracker and review
+
+- Track work in JIRA project `OSC` only (`https://vatsalshahofficial.atlassian.net`). Do not create, comment, or transition ClickUp tasks. Old ClickUp IDs in history stay as history. Do not paste `steering/` into JIRA.
+- OpenSSF Gold needs a second unrelated contributor and two-person review. On every pull request, request review from `vatsalshah-ai` and `vatsalshah12`. Do not claim OpenSSF Gold. Requesting those two accounts does not by itself prove a second unrelated contributor.

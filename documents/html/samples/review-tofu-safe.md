@@ -36,5 +36,5 @@ Static checks found nothing that blocks under this profile. A human must still d
 - Data-bearing detection is a resource-type name heuristic, not knowledge of what the resource stores.
 - No plan was executed or confirmed against a live workspace.
 
-Report SHA-256 (unkeyed, tamper evidence only): `d65729f923524ed2882752633e47d627a2d890246e7f66d861d029c1f1c480cd`  
-Tool: deploysutra-ai 0.2.0 by Vatsal Shah
+Report SHA-256 (unkeyed, tamper evidence only): `99c17ac9322214a7af7c7e4efece7ddec399ea6b793c8d57a3d21de2ac9f79b4`  
+Tool: deploysutra-ai 0.2.1 by Vatsal Shah

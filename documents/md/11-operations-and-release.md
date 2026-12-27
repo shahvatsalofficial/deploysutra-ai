@@ -3,7 +3,7 @@
 DeploySutra is a CLI, so "operations" means how to run it reliably and how the project itself is released. Runbooks here cover **DeploySutra only**, never your production targets.
 
 ## Running in CI
-Pin the version (`npx -y deploysutra-ai@0.2.0`), run offline, treat exit 2 as a blocking signal for human review, upload `report/` as an artifact. The step needs no secrets and no network beyond fetching the package.
+Pin the version (`npx -y deploysutra-ai@0.2.1`), run offline, treat exit 2 as a blocking signal for human review, upload `report/` as an artifact. The step needs no secrets and no network beyond fetching the package.
 
 ## Local report API (optional)
 ```bash

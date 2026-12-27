@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-12-28
+- Add `.github/CODEOWNERS` and request review from `vatsalshah-ai` and `vatsalshah12` on every pull request.
+- Add `scripts/check-repo-settings.mjs` with planted-bad and clean tests. Offline file checks block CI. Live GitHub collaborator and required-check probes stay report-only.
+- OpenSSF Gold is not claimed.
+
 ## 0.2.0 - 2026-11-17
 First public release. Rebuilt on the verified 0.1.0 starter; every offline capability was preserved and the unsafe or incomplete parts were fixed.
 
