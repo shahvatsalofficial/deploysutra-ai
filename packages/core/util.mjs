@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.2.1';
 export const SCHEMA_VERSION = '2.0';
 export const MAX_INPUT_BYTES = 1024 * 1024;
 export const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');

@@ -2,7 +2,7 @@
 
 **Overall:** PASS_WITH_NOT_RUN  
 **Checks:** 42 passed, 0 failed, 7 not run of 49  
-**Generated:** 2026-11-17T17:13:23.810Z
+**Generated:** 2026-12-27T18:52:47.563Z
 
 > Measured by running the tool against itself. It supports the claims it makes about itself (offline, read-only, no secret leakage, deterministic, fail-closed gate). It is not a certification of any deployment, and it does not replace independent third-party review.
 
@@ -14,7 +14,7 @@ The repository test suite executed as a child process; counts are parsed from it
 
 | Check | Result | Detail |
 | --- | --- | --- |
-| node --test suite | PASS | 312 tests: 308 passed, 0 failed, 4 skipped |
+| node --test suite | PASS | 316 tests: 312 passed, 0 failed, 4 skipped |
 
 ## Rule accuracy on the labelled corpus
 
@@ -70,7 +70,7 @@ SHA-256 seals are tamper evidence, not signatures. The gate has exactly two stat
 
 | Check | Result | Detail |
 | --- | --- | --- |
-| Equal inputs give an identical digest (deterministic) | PASS | 29ec76d7a2a7beb0… |
+| Equal inputs give an identical digest (deterministic) | PASS | db4b36a04377186a… |
 | Digest survives a JSON round trip | PASS | verify(JSON.parse(JSON.stringify(report))) is true |
 | Edited gate is detected | PASS | BLOCKED → READY edit rejected |
 | Added field is detected | PASS | extra property rejected |
@@ -94,7 +94,7 @@ Regex scans of the shipped code. They prove absence of these patterns, not absen
 | No token-shaped strings in the shipped source | PASS | 14 source files scanned |
 | Core has zero runtime dependencies | PASS | package.json has no "dependencies" |
 
-- Source tree digest: 266d433d40ce61447e05709655d006c58cd701c4d58ebf2ad857f754d4476c97
+- Source tree digest: ed90ece137921cd72570a224c387e1d455459c32dfeb671d37d85590a0ad25ee
 
 ## Performance budgets
 
@@ -104,9 +104,9 @@ Median of 5 runs on this machine. Budgets are deliberately loose guardrails agai
 
 | Check | Result | Detail |
 | --- | --- | --- |
-| assess() 200 resources before/after | PASS | median 37 ms (budget 3000 ms) |
-| parse 200 documents | PASS | median 12 ms (budget 2000 ms) |
-| rules over 200 resources | PASS | median 1 ms (budget 1000 ms) |
+| assess() 200 resources before/after | PASS | median 40 ms (budget 3000 ms) |
+| parse 200 documents | PASS | median 16 ms (budget 2000 ms) |
+| rules over 200 resources | PASS | median 3 ms (budget 1000 ms) |
 
 ## Package and instruction assets
 
@@ -116,7 +116,7 @@ Structural checks that the shipped package is internally consistent.
 
 | Check | Result | Detail |
 | --- | --- | --- |
-| package.json version matches VERSION constant | PASS | 0.2.0 |
+| package.json version matches VERSION constant | PASS | 0.2.1 |
 | bin targets exist | PASS | deploysutra, deploysutra-ai |
 | files[] entries exist | PASS | 21 entries |
 | 25 portable skills with valid frontmatter | PASS | 25 skills, 25 valid frontmatter |
@@ -144,7 +144,7 @@ Listed so nobody mistakes absence of a result for a pass.
 
 | Key | Value |
 | --- | --- |
-| tool | deploysutra-ai 0.2.0 |
+| tool | deploysutra-ai 0.2.1 |
 | node | v24.15.0 |
 | platform | win32 10.0.26300 |
 | arch | x64 |
@@ -177,4 +177,4 @@ node packages/cli/index.mjs verify --report audit-out/audit-report.json
 - A SHA-256 seal detects accidental or deliberate edits only when compared with a trusted copy; it does not authenticate the author.
 - Skill and agent files are instruction text; native activation in each IDE is untested.
 
-Report SHA-256 (unkeyed, tamper evidence only): `a2e809705de4ae230feb3187542cdb68dea8ac5d377e574e4670724258bad6ed`
+Report SHA-256 (unkeyed, tamper evidence only): `ae21b4ff784bafaa036ebb4bba6b6c0ebe487edf746c5a9f633b6d66d0903b16`

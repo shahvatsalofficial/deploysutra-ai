@@ -40,5 +40,5 @@ Do not proceed until every reason below is resolved or consciously accepted by a
 - Data-bearing detection is a resource-type name heuristic, not knowledge of what the resource stores.
 - No plan was executed or confirmed against a live workspace.
 
-Report SHA-256 (unkeyed, tamper evidence only): `bed1b2aeef85b7b3c209777277ea0926ddfedd16b3ee2c96a56f3ad2895d8478`  
-Tool: deploysutra-ai 0.2.0 by Vatsal Shah
+Report SHA-256 (unkeyed, tamper evidence only): `ae00feb9d8574029c9adb701c7e96cb6fa1f4634c3eb7c5e178544fede3e7ae3`  
+Tool: deploysutra-ai 0.2.1 by Vatsal Shah

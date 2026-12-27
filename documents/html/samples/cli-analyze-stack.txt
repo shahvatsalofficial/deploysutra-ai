@@ -95,7 +95,7 @@ Do not proceed until every reason below is resolved or consciously accepted by a
 - Dependency edges come only from the supplied manifests; anything else is reported UNKNOWN.
 - No Kubernetes/cloud connection, deployment, destructive command, or rollback was executed.
 
-Report SHA-256 (unkeyed, tamper evidence only): `963f158e9b54d8ca8ef678ce929f8a4756d21e300488d2a257f3ab655e73bfea`  
-Tool: deploysutra-ai 0.2.0 by Vatsal Shah
+Report SHA-256 (unkeyed, tamper evidence only): `ba560c73bc8e505643b25c67fcbaba4adf07e6f22c1d2df735f9e42b2f301b94`  
+Tool: deploysutra-ai 0.2.1 by Vatsal Shah
 
 [exit 2]

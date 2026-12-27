@@ -26,6 +26,8 @@ jobs:
           node-version: ${{ matrix.node }}
       - name: Unit, integration, security, MCP and skills tests
         run: npm test
+      - name: CODEOWNERS and pull request template
+        run: node scripts/check-repo-settings.mjs
       - name: Host doctor
         run: npm run doctor
       - name: Offline demo (regenerates every sample report)

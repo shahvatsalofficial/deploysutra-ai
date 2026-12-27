@@ -1,4 +1,4 @@
-# DeploySutra AI - Verified Implementation Status (v0.2.0)
+# DeploySutra AI - Verified Implementation Status (v0.2.1)
 
 Not a production deployment controller. It analyses files and writes reports; humans decide. Maturity words: **Implemented**, **Tested** (automated tests exist and pass), **Planned**, **Unsupported**.
 
@@ -21,7 +21,8 @@ Not a production deployment controller. It analyses files and writes reports; hu
 | Loopback read-only report API | Yes | Yes | Local demo only; no TLS/RBAC/tenancy |
 | MCP server (stdio, six read-only tools) | Yes | Scripted JSON-RPC client | MCP Inspector and third-party clients **not** run |
 | 25 skills + 20 agent files, project-local installer for 6 IDE layouts | Yes | File copy tested | Native activation in each IDE **untested** |
-| GitHub Actions CI (3 OS x 3 Node), package smoke test, secret scan | Yes | See Actions tab | |
+| GitHub Actions CI (3 OS x 3 Node), package smoke test, secret scan | Yes | See Actions tab |
+| CODEOWNERS and reviewer request (`vatsalshah-ai`, `vatsalshah12`) | Yes | `.github/CODEOWNERS`, `scripts/check-repo-settings.mjs` | |
 | npm package `deploysutra-ai` | Yes | `npm pack` + clean-install smoke in CI | |
 | Official YAML AST parser, JSON-schema admission validation | Planned | | Needs a dependency ADR |
 | OPA/Conftest, Helm/Kustomize rendering, Trivy, Cosign | Planned | | Opt-in, sandboxed, version-pinned adapters |

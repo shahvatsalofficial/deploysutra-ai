@@ -22,6 +22,7 @@ Package: npm `deploysutra-ai` (bins: `deploysutra`, `deploysutra-ai`). Repositor
 - Rollback declarations are DECLARED_NOT_VERIFIED, never "ready". Reports are sealed with SHA-256 (tamper evidence, not a signature).
 - The rule corpus (50 cases) is author-labelled regression data, not an independent benchmark.
 - 25 portable Agent Skills (SKILL.md) and 20 role files for Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, OpenCode; native activation in each host is untested.
+- Pull requests request review from GitHub users vatsalshah-ai and vatsalshah12 through CODEOWNERS. OpenSSF Gold is not claimed.
 
 ## Docs
 - [README](README.md)

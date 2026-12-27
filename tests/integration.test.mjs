@@ -20,7 +20,7 @@ const canSymlink = (() => { const d = tmp(); try { fs.symlinkSync(d, path.join(d
 const sym = (name, fn) => test(name, {skip: canSymlink ? false : 'cannot create symlinks on this OS user'}, fn);
 
 test('CLI help lists no deployment command', () => { const r = exe('help'); assert.equal(r.status, 0); assert(r.stdout.includes('No deploy/apply/cluster-write command')); for (const c of ['apply', 'deploy', 'destroy', 'rollback', 'exec', 'sync']) assert(!new RegExp(`^\\s{2}${c}\\b`, 'm').test(r.stdout), c); });
-test('CLI version', () => { const r = exe('--version'); assert.equal(r.status, 0); assert.equal(r.stdout.trim(), '0.2.0'); });
+test('CLI version', () => { const r = exe('--version'); assert.equal(r.status, 0); assert.equal(r.stdout.trim(), '0.2.1'); });
 test('CLI doctor reports no cluster access', () => { const r = exe('doctor'); assert.equal(r.status, 0); const j = JSON.parse(r.stdout); assert.equal(j.cloudAccess, 'NOT_USED'); assert.equal(j.deploymentCommandsAvailable, false); assert.equal(j.apiKeyRequired, false); });
 test('CLI rules lists 19 stable IDs', () => { const r = exe('rules'); assert.equal(JSON.parse(r.stdout).rules.length, 19); });
 test('CLI explain prints remediation', () => { const r = exe('explain', 'DS-K8S-012'); assert.equal(r.status, 0); assert(JSON.parse(r.stdout).remediation); });

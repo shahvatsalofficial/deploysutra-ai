@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "product": "DeploySutra AI",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "rulesVersion": "2.0",
   "scope": "OFFLINE_STATIC_K8S",
   "profile": {
@@ -561,7 +561,7 @@
   ],
   "integrity": {
     "algorithm": "SHA-256",
-    "digest": "9715f8ddd2df3f7ce7bf70798a567306bdef9d68d9bc57c58d827f5825bbe05b",
+    "digest": "f8f826bcf1358ecacca85f1773b4becf175d67e9e231ffc66527ca9a2f8ca773",
     "meaning": "Unkeyed integrity checksum, NOT a signature or proof of authenticity"
   }
 }

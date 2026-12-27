@@ -46,3 +46,5 @@ No dates are promised.
 **Which platforms?** CI runs Ubuntu, Windows and macOS on Node 20, 22 and 24.
 
 **How do I cite it?** See `CITATION.cff`.
+
+**Who reviews a pull request?** `.github/CODEOWNERS` requests `vatsalshah-ai` and `vatsalshah12`. Review is requested, not required to merge. OpenSSF Gold is not claimed.
