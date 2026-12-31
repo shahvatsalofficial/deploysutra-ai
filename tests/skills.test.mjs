@@ -29,3 +29,4 @@ test('no token-shaped secrets anywhere in the repo text', () => {
   const walk = (d, o = []) => { for (const e of fs.readdirSync(d, {withFileTypes: true})) { if (['node_modules', '.git'].includes(e.name)) continue; const p = path.join(d, e.name); if (e.isDirectory()) walk(p, o); else if (/\.(md|mjs|json|ya?ml|txt|html|cff|mdc)$/.test(e.name)) o.push(p); } return o; };
   for (const f of walk(root)) { if (/audit\.mjs$|skills\.test\.mjs$/.test(f)) continue; assert(!re.test(fs.readFileSync(f, 'utf8')), f); }
 });
+test('CI has no macOS jobs (runners never arrive and fail the run)', () => { const dir = path.join(root, '.github/workflows'); for (const f of fs.readdirSync(dir)) assert(!/macos/i.test(fs.readFileSync(path.join(dir, f), 'utf8')), f); });
